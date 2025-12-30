@@ -1,0 +1,33 @@
+.full{
+    background-color: blueviolet;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 200px;
+
+}
+
+.menu{
+    display: flex;
+    list-style: none;
+    
+}
+
+li{
+    font-size: 2em;
+    margin-left: 10px;
+}
+
+li:hover{
+    background-color: brown;
+    color: white;
+}
+.link:hover{
+    background-color: brown;
+    color: white;
+}
+
+.link:focus{
+    background-color: black;
+    color: white;
+}
